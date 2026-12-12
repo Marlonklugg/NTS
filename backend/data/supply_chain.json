@@ -1,0 +1,406 @@
+{
+  "NVDA": {
+    "hq": {"country": "United States", "city": "Santa Clara, CA", "lat": 37.37, "lon": -121.96},
+    "geo_revenue": [{"region": "United States", "pct": 47}, {"region": "Taiwan", "pct": 16}, {"region": "China/HK", "pct": 13}, {"region": "Singapore", "pct": 15}, {"region": "Rest of World", "pct": 9}],
+    "suppliers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "4nm/3nm Wafer Foundry"},
+      {"symbol": "SKHY", "name": "SK Hynix", "country": "South Korea", "lat": 37.24, "lon": 127.49, "relation": "HBM3E High-Bandwidth Memory"},
+      {"symbol": "MU", "name": "Micron Technology", "country": "United States", "lat": 43.61, "lon": -116.20, "relation": "HBM3E & GDDR6X Memory"},
+      {"symbol": "ASML", "name": "ASML Holding", "country": "Netherlands", "lat": 51.41, "lon": 5.42, "relation": "EUV Lithography (via TSM)"},
+      {"symbol": "AVGO", "name": "Broadcom", "country": "United States", "lat": 37.43, "lon": -122.10, "relation": "Networking / SerDes IP"}
+    ],
+    "customers": [
+      {"symbol": "MSFT", "name": "Microsoft", "country": "United States", "lat": 47.64, "lon": -122.13, "relation": "Azure AI Clusters (~15% rev)"},
+      {"symbol": "META", "name": "Meta Platforms", "country": "United States", "lat": 37.48, "lon": -122.15, "relation": "Llama AI Training (~10% rev)"},
+      {"symbol": "AMZN", "name": "Amazon", "country": "United States", "lat": 47.62, "lon": -122.34, "relation": "AWS EC2 GPU Instances"},
+      {"symbol": "GOOGL", "name": "Alphabet", "country": "United States", "lat": 37.42, "lon": -122.08, "relation": "Google Cloud AI"},
+      {"symbol": "SMCI", "name": "Super Micro Computer", "country": "United States", "lat": 37.41, "lon": -121.91, "relation": "HGX AI Server Integration"},
+      {"symbol": "TSLA", "name": "Tesla", "country": "United States", "lat": 30.22, "lon": -97.62, "relation": "FSD Dojo / Training Clusters"}
+    ]
+  },
+  "AAPL": {
+    "hq": {"country": "United States", "city": "Cupertino, CA", "lat": 37.33, "lon": -122.01},
+    "geo_revenue": [{"region": "Americas", "pct": 43}, {"region": "Europe", "pct": 26}, {"region": "Greater China", "pct": 17}, {"region": "Japan", "pct": 6}, {"region": "Rest of Asia Pacific", "pct": 8}],
+    "suppliers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "A-Series & M-Series Silicon"},
+      {"symbol": "QCOM", "name": "Qualcomm", "country": "United States", "lat": 32.90, "lon": -117.20, "relation": "5G Baseband Modems"},
+      {"symbol": "AVGO", "name": "Broadcom", "country": "United States", "lat": 37.43, "lon": -122.10, "relation": "RF Front-End & Wi-Fi/BT"},
+      {"symbol": "TXN", "name": "Texas Instruments", "country": "United States", "lat": 32.91, "lon": -96.75, "relation": "Power Management ICs"},
+      {"symbol": "SWKS", "name": "Skyworks Solutions", "country": "United States", "lat": 33.66, "lon": -117.86, "relation": "RF Power Amplifiers"},
+      {"symbol": "HON", "name": "Foxconn (Zhengzhou)", "country": "China", "lat": 34.75, "lon": 113.62, "relation": "iPhone Final Assembly"}
+    ],
+    "customers": [
+      {"symbol": "VZ", "name": "Verizon", "country": "United States", "lat": 40.75, "lon": -73.98, "relation": "US Carrier Distribution"},
+      {"symbol": "TMUS", "name": "T-Mobile US", "country": "United States", "lat": 47.58, "lon": -122.17, "relation": "US Carrier Distribution"},
+      {"symbol": "BBY", "name": "Best Buy", "country": "United States", "lat": 44.88, "lon": -93.28, "relation": "North America Retail"},
+      {"symbol": "COST", "name": "Costco Wholesale", "country": "United States", "lat": 47.55, "lon": -122.06, "relation": "Wholesale Channel"}
+    ]
+  },
+  "MSFT": {
+    "hq": {"country": "United States", "city": "Redmond, WA", "lat": 47.64, "lon": -122.13},
+    "geo_revenue": [{"region": "United States", "pct": 51}, {"region": "Europe / EMEA", "pct": 29}, {"region": "Asia Pacific", "pct": 20}],
+    "suppliers": [
+      {"symbol": "NVDA", "name": "NVIDIA", "country": "United States", "lat": 37.37, "lon": -121.96, "relation": "H100 / B200 AI Accelerators"},
+      {"symbol": "AMD", "name": "AMD", "country": "United States", "lat": 37.38, "lon": -121.97, "relation": "EPYC Server CPUs & MI300X"},
+      {"symbol": "INTC", "name": "Intel", "country": "United States", "lat": 37.39, "lon": -121.96, "relation": "Xeon Server Processors"},
+      {"symbol": "MRVL", "name": "Marvell Technology", "country": "United States", "lat": 37.39, "lon": -121.98, "relation": "Custom Cloud Silicon & Optical"},
+      {"symbol": "ANET", "name": "Arista Networks", "country": "United States", "lat": 37.38, "lon": -121.99, "relation": "400G/800G Data Center Switches"}
+    ],
+    "customers": [
+      {"symbol": "OPEN", "name": "Enterprise Fortune 500", "country": "United States", "lat": 40.71, "lon": -74.01, "relation": "M365 & Azure Cloud"},
+      {"symbol": "AAPL", "name": "Apple", "country": "United States", "lat": 37.33, "lon": -122.01, "relation": "Enterprise Software / Cloud"},
+      {"symbol": "ACN", "name": "Accenture", "country": "Ireland", "lat": 53.35, "lon": -6.26, "relation": "Global Cloud Transformation"}
+    ]
+  },
+  "AMZN": {
+    "hq": {"country": "United States", "city": "Seattle, WA", "lat": 47.62, "lon": -122.34},
+    "geo_revenue": [{"region": "United States", "pct": 69}, {"region": "Germany", "pct": 7}, {"region": "United Kingdom", "pct": 6}, {"region": "Japan", "pct": 5}, {"region": "Rest of World", "pct": 13}],
+    "suppliers": [
+      {"symbol": "NVDA", "name": "NVIDIA", "country": "United States", "lat": 37.37, "lon": -121.96, "relation": "AWS GPU Infrastructure"},
+      {"symbol": "MRVL", "name": "Marvell Technology", "country": "United States", "lat": 37.39, "lon": -121.98, "relation": "Trainium/Graviton Interconnects"},
+      {"symbol": "INTC", "name": "Intel", "country": "United States", "lat": 37.39, "lon": -121.96, "relation": "AWS Xeon Compute Fleet"},
+      {"symbol": "RIVN", "name": "Rivian Automotive", "country": "United States", "lat": 33.66, "lon": -117.75, "relation": "Electric Delivery Vans"}
+    ],
+    "customers": [
+      {"symbol": "NFLX", "name": "Netflix", "country": "United States", "lat": 37.26, "lon": -121.96, "relation": "AWS Streaming Infrastructure"},
+      {"symbol": "ADBE", "name": "Adobe", "country": "United States", "lat": 37.33, "lon": -121.89, "relation": "AWS Cloud Hosting"},
+      {"symbol": "PDD", "name": "Global Merchants", "country": "United Kingdom", "lat": 51.51, "lon": -0.13, "relation": "Marketplace & FBA"}
+    ]
+  },
+  "GOOGL": {
+    "hq": {"country": "United States", "city": "Mountain View, CA", "lat": 37.42, "lon": -122.08},
+    "geo_revenue": [{"region": "United States", "pct": 48}, {"region": "EMEA", "pct": 29}, {"region": "APAC", "pct": 17}, {"region": "Other Americas", "pct": 6}],
+    "suppliers": [
+      {"symbol": "AVGO", "name": "Broadcom", "country": "United States", "lat": 37.43, "lon": -122.10, "relation": "Custom TPU AI ASIC Co-Design"},
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "Tensor & TPU Fabrication"},
+      {"symbol": "NVDA", "name": "NVIDIA", "country": "United States", "lat": 37.37, "lon": -121.96, "relation": "Cloud GPU Compute"},
+      {"symbol": "CSCO", "name": "Cisco Systems", "country": "United States", "lat": 37.41, "lon": -121.95, "relation": "Core Routing & Optical"}
+    ],
+    "customers": [
+      {"symbol": "AAPL", "name": "Apple", "country": "United States", "lat": 37.33, "lon": -122.01, "relation": "Google Cloud & Search Partner"},
+      {"symbol": "META", "name": "Global Advertisers", "country": "Germany", "lat": 50.11, "lon": 8.68, "relation": "Search & YouTube Ads"},
+      {"symbol": "SPOT", "name": "Spotify", "country": "Sweden", "lat": 59.33, "lon": 18.07, "relation": "GCP Cloud Infrastructure"}
+    ]
+  },
+  "META": {
+    "hq": {"country": "United States", "city": "Menlo Park, CA", "lat": 37.48, "lon": -122.15},
+    "geo_revenue": [{"region": "US & Canada", "pct": 45}, {"region": "Europe", "pct": 23}, {"region": "Asia-Pacific", "pct": 20}, {"region": "Rest of World", "pct": 12}],
+    "suppliers": [
+      {"symbol": "NVDA", "name": "NVIDIA", "country": "United States", "lat": 37.37, "lon": -121.96, "relation": "H100 / Blackwell AI Clusters"},
+      {"symbol": "AVGO", "name": "Broadcom", "country": "United States", "lat": 37.43, "lon": -122.10, "relation": "MTIA Custom Silicon & Tomahawk"},
+      {"symbol": "QCOM", "name": "Qualcomm", "country": "United States", "lat": 32.90, "lon": -117.20, "relation": "Quest XR SoCs"},
+      {"symbol": "AMD", "name": "AMD", "country": "United States", "lat": 37.38, "lon": -121.97, "relation": "MI300X Inference & EPYC"}
+    ],
+    "customers": [
+      {"symbol": "AMZN", "name": "E-Commerce Advertisers", "country": "United States", "lat": 40.71, "lon": -74.01, "relation": "Performance Ad Buyers"},
+      {"symbol": "PDD", "name": "Cross-Border Retailers", "country": "China", "lat": 31.23, "lon": 121.47, "relation": "Direct-to-Consumer Ad Spend"}
+    ]
+  },
+  "TSLA": {
+    "hq": {"country": "United States", "city": "Austin, TX", "lat": 30.22, "lon": -97.62},
+    "geo_revenue": [{"region": "United States", "pct": 48}, {"region": "China", "pct": 22}, {"region": "Europe & Other", "pct": 30}],
+    "suppliers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "FSD AI Inference Silicon"},
+      {"symbol": "NVDA", "name": "NVIDIA", "country": "United States", "lat": 37.37, "lon": -121.96, "relation": "AI Training Superclusters"},
+      {"symbol": "PCRFY", "name": "Panasonic Energy", "country": "Japan", "lat": 34.69, "lon": 135.50, "relation": "2170 Battery Cells (Nevada)"},
+      {"symbol": "CATL", "name": "CATL", "country": "China", "lat": 26.66, "lon": 119.55, "relation": "LFP Cells (Shanghai/Megapack)"},
+      {"symbol": "ON", "name": "onsemi", "country": "United States", "lat": 33.48, "lon": -111.98, "relation": "SiC Power Inverters"},
+      {"symbol": "STM", "name": "STMicroelectronics", "country": "Switzerland", "lat": 46.20, "lon": 6.14, "relation": "SiC MOSFET Modules"}
+    ],
+    "customers": [
+      {"symbol": "HTZ", "name": "Global EV Fleet & Retail", "country": "United States", "lat": 34.05, "lon": -118.24, "relation": "Model 3/Y Direct Consumers"},
+      {"symbol": "NEE", "name": "Utility Grid Operators", "country": "United States", "lat": 26.84, "lon": -80.08, "relation": "Megapack Energy Storage"}
+    ]
+  },
+  "AVGO": {
+    "hq": {"country": "United States", "city": "Palo Alto, CA", "lat": 37.43, "lon": -122.10},
+    "geo_revenue": [{"region": "United States", "pct": 35}, {"region": "China/HK", "pct": 22}, {"region": "Singapore", "pct": 21}, {"region": "Europe & Other", "pct": 22}],
+    "suppliers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "Custom AI ASIC & Switch Fab"},
+      {"symbol": "ASML", "name": "ASML Holding", "country": "Netherlands", "lat": 51.41, "lon": 5.42, "relation": "Lithography Equipment Chain"},
+      {"symbol": "ASEH", "name": "ASE Technology", "country": "Taiwan", "lat": 22.72, "lon": 120.30, "relation": "CoWoS / Advanced Packaging"}
+    ],
+    "customers": [
+      {"symbol": "AAPL", "name": "Apple", "country": "United States", "lat": 37.33, "lon": -122.01, "relation": "Wireless RF Chips (~20% rev)"},
+      {"symbol": "GOOGL", "name": "Alphabet", "country": "United States", "lat": 37.42, "lon": -122.08, "relation": "Custom TPU AI Accelerators"},
+      {"symbol": "META", "name": "Meta Platforms", "country": "United States", "lat": 37.48, "lon": -122.15, "relation": "Custom AI Silicon & Ethernet"},
+      {"symbol": "CSCO", "name": "Cisco Systems", "country": "United States", "lat": 37.41, "lon": -121.95, "relation": "Jericho / Tomahawk Switch Silicon"}
+    ]
+  },
+  "AMD": {
+    "hq": {"country": "United States", "city": "Santa Clara, CA", "lat": 37.38, "lon": -121.97},
+    "geo_revenue": [{"region": "United States", "pct": 35}, {"region": "China/HK", "pct": 20}, {"region": "Taiwan", "pct": 14}, {"region": "Japan/Europe/Other", "pct": 31}],
+    "suppliers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "EPYC, Ryzen & MI300 Fab"},
+      {"symbol": "GFS", "name": "GlobalFoundries", "country": "United States", "lat": 42.96, "lon": -73.76, "relation": "I/O Die Fabrication"},
+      {"symbol": "SKHY", "name": "SK Hynix", "country": "South Korea", "lat": 37.24, "lon": 127.49, "relation": "HBM3 Memory for Instinct"}
+    ],
+    "customers": [
+      {"symbol": "MSFT", "name": "Microsoft", "country": "United States", "lat": 47.64, "lon": -122.13, "relation": "Azure EPYC & MI300X"},
+      {"symbol": "META", "name": "Meta Platforms", "country": "United States", "lat": 37.48, "lon": -122.15, "relation": "Data Center Compute"},
+      {"symbol": "SONY", "name": "Sony", "country": "Japan", "lat": 35.63, "lon": 139.74, "relation": "PlayStation Custom APU"},
+      {"symbol": "HPQ", "name": "HP / Dell / Lenovo", "country": "United States", "lat": 37.41, "lon": -122.15, "relation": "Ryzen Client PC OEMs"}
+    ]
+  },
+  "QCOM": {
+    "hq": {"country": "United States", "city": "San Diego, CA", "lat": 32.90, "lon": -117.20},
+    "geo_revenue": [{"region": "China/HK", "pct": 46}, {"region": "Vietnam", "pct": 12}, {"region": "South Korea", "pct": 19}, {"region": "United States", "pct": 5}, {"region": "Rest of World", "pct": 18}],
+    "suppliers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "Snapdragon Flagship SoCs"},
+      {"symbol": "SSNLF", "name": "Samsung Foundry", "country": "South Korea", "lat": 37.26, "lon": 127.05, "relation": "RF / Mobile Foundry"},
+      {"symbol": "ARM", "name": "Arm Holdings", "country": "United Kingdom", "lat": 52.18, "lon": 0.18, "relation": "CPU ISA Licensing"}
+    ],
+    "customers": [
+      {"symbol": "AAPL", "name": "Apple", "country": "United States", "lat": 37.33, "lon": -122.01, "relation": "5G Modem Chips (~20% rev)"},
+      {"symbol": "SSNLF", "name": "Samsung Electronics", "country": "South Korea", "lat": 37.26, "lon": 127.05, "relation": "Galaxy Snapdragon SoCs"},
+      {"symbol": "XIACF", "name": "Xiaomi", "country": "China", "lat": 39.90, "lon": 116.40, "relation": "Android Flagship SoCs"}
+    ]
+  },
+  "INTC": {
+    "hq": {"country": "United States", "city": "Santa Clara, CA", "lat": 37.39, "lon": -121.96},
+    "geo_revenue": [{"region": "China/HK", "pct": 29}, {"region": "United States", "pct": 26}, {"region": "Singapore", "pct": 16}, {"region": "Taiwan/Europe/Other", "pct": 29}],
+    "suppliers": [
+      {"symbol": "ASML", "name": "ASML Holding", "country": "Netherlands", "lat": 51.41, "lon": 5.42, "relation": "High-NA EUV Lithography"},
+      {"symbol": "AMAT", "name": "Applied Materials", "country": "United States", "lat": 37.37, "lon": -121.98, "relation": "Deposition & Etch Tools"},
+      {"symbol": "LRCX", "name": "Lam Research", "country": "United States", "lat": 37.49, "lon": -121.96, "relation": "Wafer Etch Equipment"},
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "Arrow/Lunar Lake Compute Tiles"}
+    ],
+    "customers": [
+      {"symbol": "DELL", "name": "Dell Technologies", "country": "United States", "lat": 30.48, "lon": -97.67, "relation": "Client & Server OEM (~19%)"},
+      {"symbol": "LNVGY", "name": "Lenovo", "country": "China", "lat": 39.98, "lon": 116.30, "relation": "PC & Server OEM (~12%)"},
+      {"symbol": "HPQ", "name": "HP Inc.", "country": "United States", "lat": 37.41, "lon": -122.15, "relation": "Client PC OEM (~10%)"}
+    ]
+  },
+  "MU": {
+    "hq": {"country": "United States", "city": "Boise, ID", "lat": 43.61, "lon": -116.20},
+    "geo_revenue": [{"region": "United States", "pct": 52}, {"region": "Taiwan", "pct": 18}, {"region": "China/HK", "pct": 14}, {"region": "Rest of World", "pct": 16}],
+    "suppliers": [
+      {"symbol": "ASML", "name": "ASML Holding", "country": "Netherlands", "lat": 51.41, "lon": 5.42, "relation": "DRAM EUV Lithography"},
+      {"symbol": "LRCX", "name": "Lam Research", "country": "United States", "lat": 37.49, "lon": -121.96, "relation": "3D NAND / DRAM Etch"},
+      {"symbol": "AMAT", "name": "Applied Materials", "country": "United States", "lat": 37.37, "lon": -121.98, "relation": "Wafer Fab Deposition"}
+    ],
+    "customers": [
+      {"symbol": "NVDA", "name": "NVIDIA", "country": "United States", "lat": 37.37, "lon": -121.96, "relation": "HBM3E & GDDR6X"},
+      {"symbol": "AAPL", "name": "Apple", "country": "United States", "lat": 37.33, "lon": -122.01, "relation": "Mobile LPDDR5 & NAND"},
+      {"symbol": "DELL", "name": "Dell / Server OEMs", "country": "United States", "lat": 30.48, "lon": -97.67, "relation": "Enterprise DDR5 & SSDs"}
+    ]
+  },
+  "AMAT": {
+    "hq": {"country": "United States", "city": "Santa Clara, CA", "lat": 37.37, "lon": -121.98},
+    "geo_revenue": [{"region": "China", "pct": 37}, {"region": "Taiwan", "pct": 18}, {"region": "South Korea", "pct": 16}, {"region": "United States", "pct": 14}, {"region": "Japan/Europe/Other", "pct": 15}],
+    "suppliers": [
+      {"symbol": "MKSI", "name": "MKS Instruments", "country": "United States", "lat": 42.65, "lon": -71.14, "relation": "RF Power & Vacuum Subsystems"},
+      {"symbol": "AEIS", "name": "Advanced Energy", "country": "United States", "lat": 39.74, "lon": -104.99, "relation": "Plasma Power Delivery"}
+    ],
+    "customers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "Leading-Edge Fab Equipment"},
+      {"symbol": "SSNLF", "name": "Samsung Electronics", "country": "South Korea", "lat": 37.26, "lon": 127.05, "relation": "Memory & Logic Fab Tools"},
+      {"symbol": "INTC", "name": "Intel", "country": "United States", "lat": 37.39, "lon": -121.96, "relation": "Foundry Process Tools"}
+    ]
+  },
+  "LRCX": {
+    "hq": {"country": "United States", "city": "Fremont, CA", "lat": 37.49, "lon": -121.96},
+    "geo_revenue": [{"region": "China", "pct": 38}, {"region": "South Korea", "pct": 21}, {"region": "Taiwan", "pct": 15}, {"region": "Japan/US/Other", "pct": 26}],
+    "suppliers": [
+      {"symbol": "UCTT", "name": "Ultra Clean Holdings", "country": "United States", "lat": 37.67, "lon": -122.09, "relation": "Gas Delivery Subsystems"},
+      {"symbol": "ICHR", "name": "Ichor Holdings", "country": "United States", "lat": 37.48, "lon": -121.94, "relation": "Fluid Delivery Modules"}
+    ],
+    "customers": [
+      {"symbol": "MU", "name": "Micron Technology", "country": "United States", "lat": 43.61, "lon": -116.20, "relation": "High-Aspect-Ratio NAND Etch"},
+      {"symbol": "SKHY", "name": "SK Hynix", "country": "South Korea", "lat": 37.24, "lon": 127.49, "relation": "HBM / DRAM Etch"},
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "Advanced Logic Etch"}
+    ]
+  },
+  "ASML": {
+    "hq": {"country": "Netherlands", "city": "Veldhoven", "lat": 51.41, "lon": 5.42},
+    "geo_revenue": [{"region": "Taiwan", "pct": 29}, {"region": "China", "pct": 29}, {"region": "South Korea", "pct": 24}, {"region": "United States", "pct": 13}, {"region": "Europe", "pct": 5}],
+    "suppliers": [
+      {"symbol": "ZEISS", "name": "Carl Zeiss SMT", "country": "Germany", "lat": 48.79, "lon": 10.10, "relation": "EUV Precision Mirrors & Optics"},
+      {"symbol": "TRUMPF", "name": "TRUMPF", "country": "Germany", "lat": 48.83, "lon": 9.07, "relation": "CO2 EUV Drive Lasers"},
+      {"symbol": "CYMER", "name": "Cymer (US Light Sources)", "country": "United States", "lat": 33.01, "lon": -117.10, "relation": "DUV/EUV Light Sources"}
+    ],
+    "customers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "Largest EUV Customer"},
+      {"symbol": "SSNLF", "name": "Samsung Electronics", "country": "South Korea", "lat": 37.26, "lon": 127.05, "relation": "EUV DRAM & Logic"},
+      {"symbol": "INTC", "name": "Intel", "country": "United States", "lat": 37.39, "lon": -121.96, "relation": "High-NA EUV Launch Partner"}
+    ]
+  },
+  "COST": {
+    "hq": {"country": "United States", "city": "Issaquah, WA", "lat": 47.55, "lon": -122.06},
+    "geo_revenue": [{"region": "United States", "pct": 73}, {"region": "Canada", "pct": 14}, {"region": "International", "pct": 13}],
+    "suppliers": [
+      {"symbol": "PEP", "name": "PepsiCo", "country": "United States", "lat": 41.03, "lon": -73.70, "relation": "Beverage & Frito-Lay Supply"},
+      {"symbol": "PG", "name": "Procter & Gamble", "country": "United States", "lat": 39.10, "lon": -84.51, "relation": "Consumer Staples"},
+      {"symbol": "AAPL", "name": "Apple", "country": "United States", "lat": 37.33, "lon": -122.01, "relation": "Consumer Electronics"}
+    ],
+    "customers": [
+      {"symbol": "MEMBER", "name": "130M+ Warehouse Members", "country": "United States", "lat": 41.88, "lon": -87.63, "relation": "Membership Club Retail"}
+    ]
+  },
+  "PEP": {
+    "hq": {"country": "United States", "city": "Purchase, NY", "lat": 41.03, "lon": -73.70},
+    "geo_revenue": [{"region": "North America", "pct": 58}, {"region": "Europe", "pct": 15}, {"region": "Latin America", "pct": 13}, {"region": "APAC/AMEA", "pct": 14}],
+    "suppliers": [
+      {"symbol": "ADM", "name": "Archer-Daniels-Midland", "country": "United States", "lat": 41.88, "lon": -87.63, "relation": "Corn, Sweeteners & Grains"},
+      {"symbol": "BALL", "name": "Ball Corporation", "country": "United States", "lat": 39.89, "lon": -105.08, "relation": "Aluminum Beverage Cans"}
+    ],
+    "customers": [
+      {"symbol": "WMT", "name": "Walmart", "country": "United States", "lat": 36.37, "lon": -94.21, "relation": "Largest Retail Channel (~14%)"},
+      {"symbol": "COST", "name": "Costco Wholesale", "country": "United States", "lat": 47.55, "lon": -122.06, "relation": "Club Channel Distribution"}
+    ]
+  },
+  "NFLX": {
+    "hq": {"country": "United States", "city": "Los Gatos, CA", "lat": 37.26, "lon": -121.96},
+    "geo_revenue": [{"region": "UCAN", "pct": 44}, {"region": "EMEA", "pct": 32}, {"region": "LATAM", "pct": 13}, {"region": "APAC", "pct": 11}],
+    "suppliers": [
+      {"symbol": "AMZN", "name": "Amazon Web Services", "country": "United States", "lat": 47.62, "lon": -122.34, "relation": "Cloud Compute & Storage"},
+      {"symbol": "MSFT", "name": "Microsoft", "country": "United States", "lat": 47.64, "lon": -122.13, "relation": "Ad-Tech Tier Partner"}
+    ],
+    "customers": [
+      {"symbol": "CMCSA", "name": "Comcast / Telco Bundles", "country": "United States", "lat": 39.95, "lon": -75.17, "relation": "ISP & Carrier Billing Partners"}
+    ]
+  },
+  "ADBE": {
+    "hq": {"country": "United States", "city": "San Jose, CA", "lat": 37.33, "lon": -121.89},
+    "geo_revenue": [{"region": "Americas", "pct": 60}, {"region": "EMEA", "pct": 25}, {"region": "APAC", "pct": 15}],
+    "suppliers": [
+      {"symbol": "AMZN", "name": "Amazon Web Services", "country": "United States", "lat": 47.62, "lon": -122.34, "relation": "Creative Cloud Hosting"},
+      {"symbol": "NVDA", "name": "NVIDIA", "country": "United States", "lat": 37.37, "lon": -121.96, "relation": "Firefly GenAI Training"}
+    ],
+    "customers": [
+      {"symbol": "ENT", "name": "Global Enterprises & Agencies", "country": "United Kingdom", "lat": 51.51, "lon": -0.13, "relation": "Creative & Experience Cloud"}
+    ]
+  },
+  "CSCO": {
+    "hq": {"country": "United States", "city": "San Jose, CA", "lat": 37.41, "lon": -121.95},
+    "geo_revenue": [{"region": "Americas", "pct": 59}, {"region": "EMEA", "pct": 26}, {"region": "APJC", "pct": 15}],
+    "suppliers": [
+      {"symbol": "AVGO", "name": "Broadcom", "country": "United States", "lat": 37.43, "lon": -122.10, "relation": "Merchant Switch ASICs"},
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "Silicon One Foundry"},
+      {"symbol": "JBL", "name": "Jabil / Flex", "country": "Mexico", "lat": 20.66, "lon": -103.35, "relation": "Contract Hardware Assembly"}
+    ],
+    "customers": [
+      {"symbol": "GOOGL", "name": "Hyperscalers & Telcos", "country": "United States", "lat": 37.42, "lon": -122.08, "relation": "800G AI Networking & Routing"},
+      {"symbol": "T", "name": "AT&T / Verizon", "country": "United States", "lat": 32.78, "lon": -96.80, "relation": "Core Carrier Infrastructure"}
+    ]
+  },
+  "TXN": {
+    "hq": {"country": "United States", "city": "Dallas, TX", "lat": 32.91, "lon": -96.75},
+    "geo_revenue": [{"region": "China", "pct": 19}, {"region": "United States", "pct": 36}, {"region": "Europe/Japan/Other", "pct": 45}],
+    "suppliers": [
+      {"symbol": "AMAT", "name": "Applied Materials", "country": "United States", "lat": 37.37, "lon": -121.98, "relation": "300mm Analog Fab Tools"},
+      {"symbol": "KLAC", "name": "KLA Corporation", "country": "United States", "lat": 37.41, "lon": -121.91, "relation": "Wafer Inspection Tools"}
+    ],
+    "customers": [
+      {"symbol": "AAPL", "name": "Apple", "country": "United States", "lat": 37.33, "lon": -122.01, "relation": "Power & Display ICs (~10%)"},
+      {"symbol": "BOSCH", "name": "Industrial & Auto Tier-1s", "country": "Germany", "lat": 48.78, "lon": 9.18, "relation": "Automotive & Factory Analog"}
+    ]
+  },
+  "ADI": {
+    "hq": {"country": "United States", "city": "Wilmington, MA", "lat": 42.55, "lon": -71.17},
+    "geo_revenue": [{"region": "Americas", "pct": 38}, {"region": "Europe", "pct": 24}, {"region": "China", "pct": 19}, {"region": "Rest of Asia", "pct": 19}],
+    "suppliers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "External Mixed-Signal Foundry"}
+    ],
+    "customers": [
+      {"symbol": "AUTO", "name": "Global Auto OEMs (BMS)", "country": "Germany", "lat": 48.14, "lon": 11.58, "relation": "EV Battery Management ICs"},
+      {"symbol": "TELECOM", "name": "5G Base Station OEMs", "country": "Sweden", "lat": 59.33, "lon": 18.07, "relation": "RF Transceivers"}
+    ]
+  },
+  "MRVL": {
+    "hq": {"country": "United States", "city": "Santa Clara, CA", "lat": 37.39, "lon": -121.98},
+    "geo_revenue": [{"region": "United States", "pct": 25}, {"region": "China/HK", "pct": 42}, {"region": "Singapore/Taiwan/Other", "pct": 33}],
+    "suppliers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "5nm/3nm Custom AI & DSP Fab"}
+    ],
+    "customers": [
+      {"symbol": "AMZN", "name": "Amazon (AWS)", "country": "United States", "lat": 47.62, "lon": -122.34, "relation": "Custom AI Silicon & Optics"},
+      {"symbol": "GOOGL", "name": "Alphabet", "country": "United States", "lat": 37.42, "lon": -122.08, "relation": "800G PAM4 Optical DSPs"},
+      {"symbol": "MSFT", "name": "Microsoft", "country": "United States", "lat": 47.64, "lon": -122.13, "relation": "Cloud Interconnects"}
+    ]
+  },
+  "KLAC": {
+    "hq": {"country": "United States", "city": "Milpitas, CA", "lat": 37.41, "lon": -121.91},
+    "geo_revenue": [{"region": "China", "pct": 41}, {"region": "Taiwan", "pct": 24}, {"region": "United States", "pct": 12}, {"region": "South Korea/Japan/Other", "pct": 23}],
+    "suppliers": [
+      {"symbol": "COHR", "name": "Coherent Corp", "country": "United States", "lat": 40.70, "lon": -79.90, "relation": "DUV/Laser Optical Components"}
+    ],
+    "customers": [
+      {"symbol": "TSM", "name": "TSMC", "country": "Taiwan", "lat": 24.78, "lon": 121.01, "relation": "EUV Mask & Wafer Inspection"},
+      {"symbol": "SSNLF", "name": "Samsung Electronics", "country": "South Korea", "lat": 37.26, "lon": 127.05, "relation": "Process Control Systems"},
+      {"symbol": "INTC", "name": "Intel", "country": "United States", "lat": 37.39, "lon": -121.96, "relation": "Foundry Yield Metrology"}
+    ]
+  },
+  "PDD": {
+    "hq": {"country": "Ireland", "city": "Dublin", "lat": 53.35, "lon": -6.26},
+    "geo_revenue": [{"region": "China", "pct": 68}, {"region": "United States / Global (Temu)", "pct": 32}],
+    "suppliers": [
+      {"symbol": "MFG", "name": "China Direct Factories", "country": "China", "lat": 23.13, "lon": 113.26, "relation": "C2M Supply Chain Network"},
+      {"symbol": "UPS", "name": "Global Air/Last-Mile Logistics", "country": "United States", "lat": 33.75, "lon": -84.39, "relation": "Cross-Border Parcel Delivery"}
+    ],
+    "customers": [
+      {"symbol": "CONS", "name": "Global Value Consumers", "country": "United States", "lat": 40.71, "lon": -74.01, "relation": "Temu & Pinduoduo Buyers"}
+    ]
+  },
+  "SMCI": {
+    "hq": {"country": "United States", "city": "San Jose, CA", "lat": 37.41, "lon": -121.91},
+    "geo_revenue": [{"region": "United States", "pct": 72}, {"region": "Asia", "pct": 16}, {"region": "Europe", "pct": 12}],
+    "suppliers": [
+      {"symbol": "NVDA", "name": "NVIDIA", "country": "United States", "lat": 37.37, "lon": -121.96, "relation": "HGX GPU Baseboards & GPUs"},
+      {"symbol": "AMD", "name": "AMD", "country": "United States", "lat": 37.38, "lon": -121.97, "relation": "EPYC & Instinct Server CPUs"},
+      {"symbol": "INTC", "name": "Intel", "country": "United States", "lat": 37.39, "lon": -121.96, "relation": "Xeon Server Platforms"}
+    ],
+    "customers": [
+      {"symbol": "TSLA", "name": "xAI / Tesla", "country": "United States", "lat": 35.15, "lon": -90.05, "relation": "Liquid-Cooled AI Racks"},
+      {"symbol": "CRWV", "name": "GPU Cloud Providers", "country": "United States", "lat": 40.73, "lon": -74.03, "relation": "Turnkey AI Data Centers"}
+    ]
+  },
+  "ARM": {
+    "hq": {"country": "United Kingdom", "city": "Cambridge", "lat": 52.18, "lon": 0.18},
+    "geo_revenue": [{"region": "United States", "pct": 42}, {"region": "China", "pct": 21}, {"region": "Taiwan", "pct": 14}, {"region": "South Korea/Europe/Japan", "pct": 23}],
+    "suppliers": [
+      {"symbol": "SNPS", "name": "Synopsys / Cadence EDA", "country": "United States", "lat": 37.39, "lon": -122.05, "relation": "EDA Verification Toolchains"}
+    ],
+    "customers": [
+      {"symbol": "AAPL", "name": "Apple", "country": "United States", "lat": 37.33, "lon": -122.01, "relation": "A-Series & M-Series ISA"},
+      {"symbol": "QCOM", "name": "Qualcomm", "country": "United States", "lat": 32.90, "lon": -117.20, "relation": "Snapdragon Architecture License"},
+      {"symbol": "NVDA", "name": "NVIDIA", "country": "United States", "lat": 37.37, "lon": -121.96, "relation": "Grace CPU Neoverse Cores"},
+      {"symbol": "AMZN", "name": "AWS Graviton", "country": "United States", "lat": 47.62, "lon": -122.34, "relation": "Cloud Server CPU Royalties"}
+    ]
+  },
+  "PLTR": {
+    "hq": {"country": "United States", "city": "Denver, CO", "lat": 39.75, "lon": -104.99},
+    "geo_revenue": [{"region": "United States", "pct": 64}, {"region": "United Kingdom", "pct": 11}, {"region": "Rest of World", "pct": 25}],
+    "suppliers": [
+      {"symbol": "AMZN", "name": "AWS GovCloud", "country": "United States", "lat": 38.90, "lon": -77.04, "relation": "FedRAMP / IL6 Cloud Hosting"},
+      {"symbol": "MSFT", "name": "Microsoft Azure Gov", "country": "United States", "lat": 47.64, "lon": -122.13, "relation": "AIP & Defense Cloud"}
+    ],
+    "customers": [
+      {"symbol": "GOV", "name": "US Dept of Defense", "country": "United States", "lat": 38.87, "lon": -77.06, "relation": "Maven / TITAN AI Systems"},
+      {"symbol": "NHS", "name": "UK NHS & Allied Gov", "country": "United Kingdom", "lat": 51.51, "lon": -0.13, "relation": "Foundry Health Data Platform"}
+    ]
+  },
+  "MSTR": {
+    "hq": {"country": "United States", "city": "Tysons Corner, VA", "lat": 38.92, "lon": -77.23},
+    "geo_revenue": [{"region": "United States / Americas", "pct": 61}, {"region": "EMEA", "pct": 29}, {"region": "APAC", "pct": 10}],
+    "suppliers": [
+      {"symbol": "COIN", "name": "Coinbase Prime", "country": "United States", "lat": 37.77, "lon": -122.42, "relation": "BTC Treasury Custody & Execution"},
+      {"symbol": "AMZN", "name": "AWS", "country": "United States", "lat": 47.62, "lon": -122.34, "relation": "BI Cloud Infrastructure"}
+    ],
+    "customers": [
+      {"symbol": "ENT", "name": "Global BI Enterprises", "country": "United States", "lat": 40.71, "lon": -74.01, "relation": "MicroStrategy ONE Analytics"}
+    ]
+  },
+  "AMGN": {
+    "hq": {"country": "United States", "city": "Thousand Oaks, CA", "lat": 34.18, "lon": -118.88},
+    "geo_revenue": [{"region": "United States", "pct": 72}, {"region": "Europe / Rest of World", "pct": 28}],
+    "suppliers": [
+      {"symbol": "TMO", "name": "Thermo Fisher Scientific", "country": "United States", "lat": 42.38, "lon": -71.24, "relation": "Bioprocessing & Lab Reagents"},
+      {"symbol": "DHR", "name": "Danaher / Cytiva", "country": "United States", "lat": 38.90, "lon": -77.04, "relation": "Biologics Manufacturing Tech"}
+    ],
+    "customers": [
+      {"symbol": "MCK", "name": "McKesson", "country": "United States", "lat": 32.89, "lon": -96.95, "relation": "US Specialty Pharma Distribution"},
+      {"symbol": "COR", "name": "Cencora", "country": "United States", "lat": 40.08, "lon": -75.31, "relation": "US Biologics Wholesale"}
+    ]
+  }
+}

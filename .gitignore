@@ -1,0 +1,30 @@
+# Node dependencies (NOTE: frontend/dist/ IS tracked intentionally for Streamlit Community Cloud)
+node_modules/
+frontend/node_modules/
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & local runtime state
+.env
+.env.*
+backend/.env
+frontend/.env
+frontend/.env.*
+backend/data/paper_ledger.json
+backend/data/paper_ledger.tmp
+backend/data/eqs_enrichment.json
+
+# OS & Editor
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+*.log
